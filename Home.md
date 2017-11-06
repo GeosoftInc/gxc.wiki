@@ -10,6 +10,7 @@ Select a __[Release](https://github.com/GeosoftInc/gxc/releases)__ and download 
 The compiler and support tools are part of your Geosoft Desktop installation. You will need to add the Geosoft Desktop bin directory to your system path so the compiler programs can be found, and set the environment variable __INCLUDE__ to your ___gxc-9\include___ folder.  For example:
 
 >  path="%path%;C:\Program Files\Geosoft\Desktop Applications 9\bin"
+
 >  set include=c:\gxc-9\include
 
 # Compile a GX
