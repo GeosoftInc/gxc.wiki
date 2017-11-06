@@ -1,6 +1,6 @@
 # Configuration
 
-Download the source code compressed file (below) and extract to a folder named ___gxc-9.3___ on your system. This will contain the following sub-folders:
+Select a release and download the source code compressed file.  Extract to a folder named ___gxc-9.3___ on your system. This will contain the following sub-folders:
 
    | Folder | Content |
    |:------:| ------- |
