@@ -8,10 +8,11 @@ Select a __[Release](https://github.com/GeosoftInc/gxc/releases)__ and download 
    | ___include___ | GX language header files (___.gxh___) |
    | ___tools___ | extra tools for working with GXs |
 
-The ___gxc.exe___ and ___grc.exe___ files are included in the standard Geosoft desktop (Oasis montaj) installation and can be found in the ___C:\Program Files\Geosoft\Desktop Applications 9\bin___ folder.  You should include this folder in your PATH so the compilers can be resolved from the command line.
+The ___gxc.exe___ and ___grc.exe___ files are included in the standard Geosoft desktop (Oasis montaj) installation and can be found in the ___C:\Program Files\Geosoft\Desktop Applications 9\bin___ folder.  You should include this folder in your PATH so the compilers can be resolved from the command line. And you must set the INCLUDE environment variable to point to the include folder.  
 
-You must set the INCLUDE environment variable to point to the include folder.  For example:
+For example:
 
 ```
-set include=c:\geosoft_gxc\gxc-9.3\include
+set include=%include%;c:\geosoft_gxc\gxc-9.3\include
+set path=%path%;"C:\Program Files\Geosoft\Desktop Applications 9\bin"
 ```
